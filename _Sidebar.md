@@ -10,7 +10,10 @@ Notes for editors:
 
 **Get Started**
 
+*   [Overview](Overview)
 *   [Installation](Installation)
+*   [Performance](Performance)
+*   [Best Practices](Best-Practices)
 *   [API Reference](API-Reference)
 *   [Examples](Examples)
 

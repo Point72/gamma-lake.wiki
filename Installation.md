@@ -5,13 +5,13 @@ You need Python >=3.10 on your machine to install `gamma-lake`.
 ## Install with `pip`
 
 ```bash
-pip install csp gamma-lake
+pip install gamma-lake
 ```
 
 ## Install with `conda`
 
 ```bash
-conda install csp gamma-lake --channel conda-forge
+conda install gamma-lake --channel conda-forge
 ```
 
 ## Source installation
