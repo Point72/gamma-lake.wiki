@@ -27,7 +27,7 @@ The most common alternative — storing features in per-day Parquet files — br
 | Cross-group reads require expensive joins                | Gamma Lake maintains a master index; reads are aligned horizontal concatenations                    |
 | Experimental features pollute production data            | Features carry `owner` and `version` metadata; `read()` accepts a filtered metadata frame           |
 
-See [docs/performance.md](https://github.com/Point72/gamma-lake/wiki/Performance) for benchmark data comparing Gamma Lake against per-day Parquet at scale.
+See [performance](https://github.com/Point72/gamma-lake/wiki/Performance) for benchmark data comparing Gamma Lake against per-day Parquet at scale.
 
 ## Key Features
 
@@ -82,6 +82,16 @@ with tempfile.TemporaryDirectory() as tmp:
 ```
 
 Run the full annotated demo: [`examples/quickstart.py`](examples/quickstart.py)
+
+## Documentation
+
+| Document                                                                    | Description                                                 |
+| --------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| [Architecture](https://github.com/Point72/gamma-lake/wiki/Overview)         | Index design, feature groups, and append/merge semantics    |
+| [Best practices](https://github.com/Point72/gamma-lake/wiki/Best-Practices) | Recommended versioning, update, and parallel-write patterns |
+| [Performance](https://github.com/Point72/gamma-lake/wiki/Performance)       | Benchmark comparison against per-day Parquet files          |
+| [docs/benchmarking.md](docs/benchmarking)                                | Running the portable ASV read/write benchmarks              |
+| [examples/quickstart.py](examples/quickstart.py)                            | Runnable end-to-end demo                                    |
 
 ## Core API
 
